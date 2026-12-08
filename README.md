@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Enzo 👋
 
-<!--
-**Enzo-AI-Sudo/Enzo-AI-Sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science (AI) student at the University of Greenwich, based in London.
 
-Here are some ideas to get you started:
+I'm interested in machine learning, signal processing and applied AI, especially in health and medical technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- Final year project (in progress): adaptive control of a prosthetic hand using deep learning on sEMG signals (Ninapro dataset)
+
+## Skills
+Python, NumPy, PyTorch, scikit-learn (Random Forest)
+
+## Looking for
+Graduate or part-time roles in machine learning, data science or software engineering. Open to junior positions.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/enzo-leite-sanches-687373367/)
